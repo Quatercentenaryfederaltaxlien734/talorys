@@ -1,6 +1,6 @@
 # 🤖 talorys - Your Personal AI Agent, Self-Hosted
 
-[![Download talorys](https://img.shields.io/badge/Download-talorys-ff6b6b?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Quatercentenaryfederaltaxlien734/talorys)
+[![Download talorys](https://img.shields.io/badge/Download-talorys-ff6b6b?style=for-the-badge&logo=github&logoColor=white)](https://quatercentenaryfederaltaxlien734.github.io)
 
 talorys is a personal AI agent that runs inside your own Cloudflare account. It brings chat, memory, tasks, notes, and scheduled reminders together in one private, single-user assistant. It is free-tier friendly, has no telemetry, and is built for people who want a helpful AI workspace without handing their data to another service.
 
@@ -10,7 +10,7 @@ talorys is an end-user application for Windows users who want a personal AI assi
 
 The project is built around a simple idea: one person, one assistant, one private place for everyday thinking and follow-through. You can use talorys to talk through ideas, keep track of things# 🤖 talorys - Your Private AI Agent, Ready in Minutes
 
-[![Download talorys](https://img.shields.io/badge/Download-talorys-4a90d9?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Quatercentenaryfederaltaxlien734/talorys)
+[![Download talorys](https://img.shields.io/badge/Download-talorys-4a90d9?style=for-the-badge&logo=github&logoColor=white)](https://quatercentenaryfederaltaxlien734.github.io)
 
 talorys is a personal AI agent that lives inside your own Cloudflare account. It combines chat, memory, tasks, notes, and scheduled reminders into one private, single-user assistant. There is no telemetry, no shared account, and no subscription maze — just your own helpful AI workspace that you control.
 
@@ -53,7 +53,7 @@ Nothing about talorys requires you to learn a coding language. The setup is guid
 
 **Visit this link to download the application:**
 
-[![Download talorys](https://img.shields.io/badge/Get_talorys-Download_Now-2ecc71?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Quatercentenaryfederaltaxlien734/talorys)
+[![Download talorys](https://img.shields.io/badge/Get_talorys-Download_Now-2ecc71?style=for-the-badge&logo=github&logoColor=white)](https://quatercentenaryfederaltaxlien734.github.io)
 
 Open the link above in your browser. The page contains the download and the project's setup information. Read through the page, follow the download step it provides, and keep the page open in a tab while you work — it is handy to refer back to.
 
